@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "student-performance-platform"
+version = "3.0.0"
+description = "Contract-validated academic forecasting pipeline with CI verification"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.38.0",
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "scikit-learn>=1.5.0",
+  "plotly>=5.24.0",
+  "matplotlib>=3.9.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

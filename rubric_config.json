@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "target_range": [0.0, 100.0],
+  "tiers": [
+    {"min": 85.0, "label": "Distinction (A+)", "code": "T1"},
+    {"min": 70.0, "label": "Proficient (A)", "code": "T2"},
+    {"min": 55.0, "label": "Developing (B)", "code": "T3"},
+    {"min": 0.0, "label": "At Risk (C)", "code": "T4"}
+  ],
+  "intervention_thresholds": {
+    "attendance_pct_min": 75.0,
+    "practice_papers_min": 4.0,
+    "sleep_hours_min": 6.5,
+    "hours_studied_min": 4.0
+  }
+}
